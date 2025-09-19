@@ -1,0 +1,65 @@
+print("Welcome to Swathimutya restaurant")
+tiffin_items = {"dosa": 40, "idly": 40, "puri": 50, "parota": 60, "chapathi": 55}
+lunch_items = {"fried rice": 180, "full meals": 200, "half meals": 100, "curd rice": 80}
+juice_items = {"banana": 40, "sapota": 55, "karbuja": 60, "dry fruit": 120}
+snacks_items = {"biscuits": 20, "soft drinks": 25, "sweets": 100}
+while True:
+    print("\nChoose your menu:")
+    print("1 - Tiffin items")
+    print("2 - Lunch items")
+    print("3 - Juice items")
+    print("4 - Snacks")
+    print("5 - Display all your menu")
+    print("6 - Exit")
+    menu = int(input("Enter the number: "))
+    if menu == 1:
+        print("\nBILL FOR TIFFIN ITEMS")
+        print(tiffin_items)
+        item = input("Enter the tiffin item: ").lower()
+        if item in tiffin_items:
+            qty = int(input("Enter the quantity: "))
+            print("Total price:", qty * tiffin_items[item])
+            print("THANK YOU")
+        else:
+            print("Item not available!")
+    elif menu == 2:
+        print("\nBILL FOR LUNCH ITEMS")
+        print(lunch_items)
+        item = input("Enter the lunch item: ").lower()
+        if item in lunch_items:
+            qty = int(input("Enter the quantity: "))
+            print("Total price:", qty * lunch_items[item])
+            print("THANK YOU")
+        else:
+            print("Item not available!")
+    elif menu == 3:
+        print("\nBILL FOR JUICE ITEMS")
+        print(juice_items)
+        item = input("Enter the juice item: ").lower()
+        if item in juice_items:
+            qty = int(input("Enter the quantity: "))
+            print("Total price:", qty * juice_items[item])
+            print("THANK YOU")
+        else:
+            print("Item not available!")
+    elif menu == 4:
+        print("\nBILL FOR SNACKS ITEMS")
+        print(snacks_items)
+        item = input("Enter the snacks item: ").lower()
+        if item in snacks_items:
+            qty = int(input("Enter the quantity: "))
+            print("Total price:", qty * snacks_items[item])
+            print("THANK YOU")
+        else:
+            print("Item not available!")
+    elif menu == 5:
+        print("\nDisplaying full menu:")
+        print("Tiffin:", tiffin_items)
+        print("Lunch:", lunch_items)
+        print("Juice:", juice_items)
+        print("Snacks:", snacks_items)
+    elif menu == 6:
+        print("Visit AGAIN!")
+        break
+    else:
+        print("Invalid choice, try again!")
